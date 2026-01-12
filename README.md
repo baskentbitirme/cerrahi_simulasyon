@@ -38,7 +38,7 @@ To run this project locally:
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/aysenasahin/Cerrahi_Simulsyon]
+    git clone [https://github.com/baskentbitirme/cerrahi_simulasyon]
     ```
 
 2.  **Open in Unity Hub:**
